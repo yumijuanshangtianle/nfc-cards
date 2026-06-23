@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+mobile-preview-*.png
+canvas/
+素材/
+cards/*/*.png
+cards/*/*.mp3
+!cards/*/image.png
+!cards/*/audio.mp3

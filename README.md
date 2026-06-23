@@ -2,6 +2,20 @@
 
 这是 NFC 科普卡牌网页的本地静态文件。
 
+## 线上访问
+
+GitHub Pages:
+
+```text
+https://yumijuanshangtianle.github.io/nfc-cards/
+```
+
+单个卡牌页面：
+
+```text
+https://yumijuanshangtianle.github.io/nfc-cards/cards/01/
+```
+
 ## 本地预览
 
 在 `nfc-cards` 目录中运行：
